@@ -1,0 +1,582 @@
+[
+  {
+    "category": "inspiring",
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "category": "funny",
+    "quote": "I'm not arguing, I'm just explaining why I'm right.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are my today and all of my tomorrows.",
+    "author": "Leo Christopher"
+  },
+  {
+    "category": "random",
+    "quote": "Sometimes the smallest step in the right direction ends up being the biggest step.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Dream big and dare to fail.",
+    "author": "Norman Vaughan"
+  },
+  {
+    "category": "funny",
+    "quote": "Life is short. Smile while you still have teeth.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "In a sea of people, my eyes will always search for you.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Curiosity is the wick in the candle of learning.",
+    "author": "William Arthur Ward"
+  },
+  {
+    "category": "inspiring",
+    "quote": "Do what you can with what you have where you are.",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "category": "funny",
+    "quote": "I put the pro in procrastinate.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You make my heart smile.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "The best ideas come while staring at the ceiling.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Success is the sum of small efforts repeated daily.",
+    "author": "Robert Collier"
+  },
+  {
+    "category": "funny",
+    "quote": "My bed and I are perfect for each other.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Every love story is beautiful but ours is my favorite.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Silence sometimes says more than words.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Turn your wounds into wisdom.",
+    "author": "Oprah Winfrey"
+  },
+  {
+    "category": "funny",
+    "quote": "I'm on energy saving mode.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "I love you more than coffee, but please don't make me prove it.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Clouds remind us that change can be beautiful.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Act as if what you do makes a difference. It does.",
+    "author": "William James"
+  },
+  {
+    "category": "funny",
+    "quote": "I need six months of vacation twice a year.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are the reason I believe in love.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "The moon is proof that darkness can shine.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Your limitation is only your imagination.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I followed my heart and it led me to the fridge.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are my favorite notification.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Rain makes everything feel new again.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Start where you are. Use what you have.",
+    "author": "Arthur Ashe"
+  },
+  {
+    "category": "funny",
+    "quote": "If we shouldn't eat at night, why is there a light in the fridge?",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "I look at you and see the rest of my life.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Time moves slowly when you watch it.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Great things never come from comfort zones.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I'm not lazy, I'm on power saving mode.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Your smile is my favorite view.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Even the quietest moments have stories.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Believe in yourself and magic will happen.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I speak fluent sarcasm.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You had me at hello.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Coffee first, everything else later.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Hard work beats talent when talent doesn't work hard.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Why fall in love when you can fall asleep?",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Love is friendship set on fire.",
+    "author": "Jeremy Taylor"
+  },
+  {
+    "category": "random",
+    "quote": "Stars can't shine without darkness.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Small progress is still progress.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "My wallet is like an onion. Opening it makes me cry.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are my happy place.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Music is what feelings sound like.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Push yourself because no one else will.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I came. I saw. I made it awkward.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "With you, every moment matters.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "The ocean always finds its way.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Don't watch the clock. Do what it does. Keep going.",
+    "author": "Sam Levenson"
+  },
+  {
+    "category": "funny",
+    "quote": "I'm not short, I'm concentrated awesome.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You feel like home.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Some days feel like unfinished sentences.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Be stronger than your excuses.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I need a six-month holiday twice a year.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Your voice is my favorite sound.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "The wind tells stories if you listen.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Do something today your future self will thank you for.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Running late is my cardio.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are the poem I never knew how to write.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Sunsets are proof that endings can be beautiful.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Discipline is choosing between what you want now and what you want most.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Brains are awesome. I wish everybody had one.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "My heart found its rhythm in you.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Sometimes quiet roads lead to the best places.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Stay hungry. Stay foolish.",
+    "author": "Steve Jobs"
+  },
+  {
+    "category": "funny",
+    "quote": "I'm not weird. I'm limited edition.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Every moment with you is a treasure.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Morning light always feels like hope.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "category": "funny",
+    "quote": "I tried to be normal once. Worst two minutes ever.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are my favorite adventure.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Books are quiet conversations.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "The best time to start was yesterday. The next best is now.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I'm multitasking: procrastinating and being unproductive.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You complete my chaos.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Every path teaches something.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Don't stop until you're proud.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "If Monday had a face, I'd punch it.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Your laugh is my favorite melody.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Even shadows follow the light.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Make today count.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "My brain has too many tabs open.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are the best part of my day.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Life is better with unexpected moments.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Be fearless in the pursuit of what sets your soul on fire.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I whisper 'what the heck' to myself daily.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Love grows stronger with every shared moment.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Even ordinary days hide magic.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Keep going. Everything you need will come.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I planned to be productive today. Then Netflix happened.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Your love feels like sunshine.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Ideas arrive when you least expect them.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Rise above the storm and you will find sunshine.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Life happens. Coffee helps.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Forever starts every time I see you.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "A quiet mind sees the world clearly.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "The journey of a thousand miles begins with one step.",
+    "author": "Lao Tzu"
+  },
+  {
+    "category": "funny",
+    "quote": "Chocolate doesn't ask questions. Chocolate understands.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "You are my once-in-a-lifetime.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Rainy days invite deeper thoughts.",
+    "author": ""
+  },
+  {
+    "category": "inspiring",
+    "quote": "Be the energy you want to attract.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Dear sleep, I'm sorry we broke up this morning.",
+    "author": ""
+  },
+  {
+    "category": "romantic",
+    "quote": "Love begins in a moment and grows forever.",
+    "author": ""
+  },
+  {
+    "category": "random",
+    "quote": "Nature never rushes yet everything is done.",
+    "author": "Lao Tzu"
+  },
+  {
+    "category": "inspiring",
+    "quote": "Work hard in silence, let success make the noise.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "Common sense is like deodorant. People who need it never use it.",
+    "author": ""
+  },
+  {
+    "category": "funny",
+    "quote": "I love sleep; it's my favorite.",
+    "author": "Kanye West"
+  },
+  {
+    "category": "funny",
+    "quote": "I wish I had a friend like me",
+    "author": "Kanye West"
+  },
+  {
+    "category": "funny",
+    "quote": "If I got any cooler I would freeze to death",
+    "author": "Kanye West"
+  },
+  {
+    "category": "funny",
+    "quote": "My greatest pain in life is that I will never be able to see myself perform live.",
+    "author": "Kanye West"
+  },
+  {
+    "category": "funny",
+    "quote": "I hate when I'm on a flight and I wake up with a water bottle next to me like oh great now I gotta be responsible for this water bottle",
+    "author": "Kanye West"
+  },
+  {
+    "category": "funny",
+    "quote": "There's so many lonely emojis man",
+    "author": "Kanye West"
+  }
+]
